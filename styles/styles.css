@@ -1,0 +1,118 @@
+body {
+  .roboto-mono-<uniquifier> {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+};
+  margin: 0;
+  padding: 0;
+}
+
+/* Logo */
+.logo {
+  height: 60px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Navbar */
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  margin-left: 1rem;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+.nav-link:hover {
+  color: #007bff !important;
+  border-bottom: 2px solid #007bff;
+}
+/* === CARROSSEL PRINCIPAL === */
+#carousel-principal {
+  max-width: 1200px;       /* largura máxima do carrossel */
+  margin: 2rem auto;       /* centraliza */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Imagens */
+.carousel-img {
+  width: 100%;
+  height: auto;
+  max-height: 550px;       /* controla a altura máxima no desktop */
+  object-fit: contain;     /* exibe toda a imagem proporcionalmente */
+  background-color: #fff;
+  display: block;
+}
+
+/* Cetinhas */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1) drop-shadow(0 0 3px rgba(0, 0, 0, 0.7));
+  width: 2.5rem;
+  height: 2.5rem;
+  transition: transform 0.3s ease;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Transição (velocidade) */
+.carousel-item {
+  transition: opacity 1s ease-in-out; /* Altere o 1s -> 0.5s (mais rápido) | 2s (mais lento) */
+}
+
+/* Responsividade */
+ @media (max-width: 992px) {
+  .carousel-img {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-img {
+    max-height: 280px;
+  }
+}
+/* Cards */
+.card {
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
+footer a {
+  color: #fff;
+}
+footer a:hover {
+  color: #000;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .logo {
+    height: 50px;
+  }
+
+.nav-link {
+    margin-left: 0;
+    text-align: center;
+  }
+
+.carousel img {
+    max-height: 350px;
+  }
+}
