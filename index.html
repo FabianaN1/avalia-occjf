@@ -50,16 +50,17 @@
             </ul>
           </li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">CONTATO</a>
+            <a class="nav-link" href="#contatos">CONTATO</a>
+            <!-- <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">CONTATO</a> -->
+             <!-- <button class="btn btn-outline-success" type="submit">CONTATO</button> -->
           </li>
         </ul>
       </div>
     </nav>
   </div>
 </header>
-
 <!-- Carrossel principal -->
-<section id="carousel-principal" class="carousel slide carousel-fade" data-bs-ride="false">
+<div id="carousel-principal" class="carousel slide carousel-fade" data-bs-ride="false">
   <div class="carousel-inner text-center">
     <div class="carousel-item active">
       <img src="img/1regulamento_prorrogacao.png" class="carousel-img" alt="Regulamento Prorrogação">
@@ -78,24 +79,27 @@
     </div>
     <div class="carousel-item">
       <img src="img/6o_povo_leva_slider_final.png" class="carousel-img" alt="O Povo Leva">
-    </div>
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Próximo</span>
+  </div>
+  </div>
   </div>
 
   <!-- Controles (cetinhas) -->
+  <section class="container my-5 display: flex;">
   <button class="carousel-control-prev" type="button" data-bs-target="#carousel-principal" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Anterior</span>
   </button>
   <button class="carousel-control-next" type="button" data-bs-target="#carousel-principal" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Próximo</span>
   </button>
-</section>
+  </section>
 
 <!-- Cards Informações -->
-<section class="container my-5 display: flex;">
-  <div class="row g-4 justify-content-center; text-decoration-underline">
+<div class="container my-5 " style="flex-direction: column;">
+  <div class="row g-4 justify-content-center; text-decoration">
   <!-- div class posições -->
+   <div class="row">
     <div class="col-md-4 col-lg-3">
       <div class="card border-primary h-100">
         <div class="card-body text-primary">
@@ -136,9 +140,8 @@
         </div>
       </div>
     </div>
-  </div>
-<br>
-    <div class="col-md-4 col-lg-3">
+  <br>
+    <div class="col-md-4 col-lg-3 mt-3">
       <div class="card border-danger h-100">
         <div class="card-body text-danger">
           <h5 class="card-title">Clube de Leitura</h5>
@@ -147,25 +150,21 @@
         </div>
       </div>
     </div>
-  </div>
-<br>
-      <div class="col-md-4 col-lg-3">
+  <br>
+      <div class="col-md-4 col-lg-3 mt-3">
       <div class="card border-danger h-100">
         <div class="card-body text-danger">
           <h5 class="card-title">Acaso no Caos</h5>
           <p class="card-text">Laboratório de Investigação Teatral</p>
           <a href="#" class="btn btn-outline-danger btn-sm">Acesse</a>
+  <br>
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- Notícias e carrossel2-->
-<section class="container my-5 display: flex;">
-  <h5 class="text-center mb-4">Notícias</h5>
-  <div class="row">
-    <div class="col-lg-6">
+    <br>
+   <!-- Notícias e carrossel2-->
+  <h2 class="text-center mb-4 mt-4">Notícias</h2>
+      <div class="col-lg-6">
       <div id="carousel-noticias" class="carousel slide carousel-fade">
         <div class="carousel-inner">
           <div class="carousel-item active"><img src="img/1 esq.jpeg" class="d-block w-100" alt=""></div>
@@ -182,7 +181,7 @@
         </button>
       </div>
     </div>
-
+    <!--  -->
     <div class="col-lg-6 d-flex flex-column justify-content-center">
       <p>
         <strong>23/10/2025</strong> — Assinatura de convênio com FUNARJ e honrarias de Mérito Cultural reforçam compromisso do CCJF com a difusão da arte e cultura.<br><br>
@@ -191,13 +190,14 @@
         <strong>23/09/2025</strong> — Inauguração de meliponário e escultura sobre biodiversidade.<br><br>
       </p>
       <a href="#" class="btn btn-primary align-self-start">Leia mais</a>
+      </div>
     </div>
   </div>
-</section>
-</section>
+</div>
+</div>
 
 <!-- Rodapé -->
-<footer class="text-center text-white pt-4" style="background-color: rgba(214,132,9,0.85);">
+<footer class="text-center text-white pt-4" style="background-color: rgba(222, 171, 4, 0.85);">
   <div class="container pb-4">
     <div class="row row-cols-1 row-cols-md-3 g-3">
       <div class="col">
@@ -217,8 +217,7 @@
           <a href="mailto:biblioteca.ccjf@trf2.jus.br" class="text-white text-decoration-underline">biblioteca.ccjf@trf2.jus.br</a>
         </p>
       </div>
-
-          <div class="col">Acompanhe<p>Terça a domingo, 
+      <div class="col">Acompanhe<p>Terça a domingo, 
 das 11h às 19h
 (não é necessário agendar)
 
@@ -230,10 +229,11 @@ Consulte a Biblioteca
 biblioteca.ccjf@trf2.jus.br
 <br>
 Consulte o acervo</p></div>
+
 <!-- Redes Sociais -->
    <div class="col">     
         <h5>Redes Sociais</h5>
-        <ul class="list-unstyled d-flex">
+        <ul class="list-unstyled d-flex" style="margin-left: 90px;">
         <li><a href=""><img src="favicon/icons8-instagram-48.png" alt=""></a>
         <li><a href=""><img src="favicon/icons8-whatsapp-50.png" alt=""></a>
         <li><a href=""><img src="favicon/icons8-youtube-48.png" alt=""></a>
@@ -243,8 +243,12 @@ Consulte o acervo</p></div>
     </div>
 <div class="col">Visite <br> Receba a programação do CCJF por e-mail e/ou WhatsApp.
 
-  <h5>Fale Conosco</h5> 
-        <form class="display: flex; justify-content-center; text align-items-center; max-width: 300px; margin: auto;">
+<h5>Fale com a gente</h5> 
+  <footer id="contatos">
+  <!-- Conteúdo dos contatos remete ao menu -->
+  <p>Entre em contato conosco!</p>
+</footer>
+        <form class="display: flex; justify-content-center; text align-items-center; max-width: 400px; margin: auto;">
           <input type="text" class="form-control mb-2" placeholder="Seu nome*">
           <input type="email" class="form-control mb-2" placeholder="Seu e-mail*">
           <textarea class="form-control mb-2" rows="2" placeholder="Mensagem*"></textarea>
@@ -253,15 +257,14 @@ Consulte o acervo</p></div>
       </div>
     </div>
   </div>
-  <div class="p-3" style="background-color: rgba(245,169,54,0.9);">
+  <div class="p-3" style="background-color: rgba(195, 157, 2, 0.9);">
     <p class="mb-0">
       JUSTIÇA FEDERAL | Tribunal Regional Federal da 2ª Região | 2025<br>
-      Criado por Fabiana — para fins de estudo e prática.
+      Criado por Fabiana — para fins de estudos, práticas.
     </p>
   </div>
   </footer>
-
-<!-- Bootstrap JS -->
+<!-- Bootstrap -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
