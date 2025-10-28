@@ -1,12 +1,18 @@
+/* Body e tudo */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 body {
-  .roboto-mono-uniquifier 
   font-family: "Roboto Mono", monospace;
   font-optical-sizing: auto;
-  font-weight: weight;
+  font-weight: 400;
   font-style: normal;
+  background-color: #f8f9fa;
+  color: #333;
 }
-
-/* Logo */
+/*logo ccjf*/
 .logo {
   height: 60px;
   width: auto;
@@ -15,8 +21,7 @@ body {
 .logo:hover {
   transform: scale(1.05);
 }
-
-/* Navbar */
+/*meu Navbar*/
 .nav-link {
   color: #333 !important;
   font-weight: 500;
@@ -28,26 +33,22 @@ body {
   color: #007bff !important;
   border-bottom: 2px solid #007bff;
 }
-/* === CARROSSEL PRINCIPAL === */
+/*Carrossel principal*/
 #carousel-principal {
-  max-width: 1200px;       /* largura máxima do carrossel */
-  margin: 2rem auto;       /* centraliza */
+  max-width: 1200px;
+  margin: 2rem auto;
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
-
-/* Imagens */
 .carousel-img {
   width: 100%;
   height: auto;
-  max-height: 550px;       /* controla a altura máxima no desktop */
-  object-fit: contain;     /* exibe toda a imagem proporcionalmente */
+  max-height: 550px;
+  object-fit: contain;
   background-color: #fff;
   display: block;
 }
-
-/* Cetinhas */
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   filter: invert(1) drop-shadow(0 0 3px rgba(0, 0, 0, 0.7));
@@ -55,61 +56,62 @@ body {
   height: 2.5rem;
   transition: transform 0.3s ease;
 }
-
 .carousel-control-prev-icon:hover,
 .carousel-control-next-icon:hover {
   transform: scale(1.2);
 }
-
-/* Transição (velocidade) */
 .carousel-item {
-  transition: opacity 1s ease-in-out; /* Altere o 1s -> 0.5s (mais rápido) | 2s (mais lento) */
+  transition: opacity 1s ease-in-out;
 }
-
-/* Responsividade */
- @media (max-width: 992px) {
-  .carousel-img {
-    max-height: 400px;
-  }
-}
-
-@media (max-width: 576px) {
-  .carousel-img {
-    max-height: 280px;
-  }
-}
-/* Cards */
+/* Cards Informações */
 .card {
   border-radius: 10px;
   transition: transform 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
 }
 .card:hover {
   transform: translateY(-5px);
 }
-
 /* Footer */
 footer {
   font-size: 0.9rem;
+  background-color: #343a40;
+  color: #fff;
+  padding: 2rem 0;
 }
 footer a {
   color: #fff;
+  text-decoration: none;
 }
 footer a:hover {
-  color: #000;
+  color: #b8860b;
 }
-
-/* Responsivo */
-@media (max-width: 768px) {
-  .logo {
-    height: 50px;
-  }
-
-.nav-link {
-    margin-left: 0;
-    text-align: center;
-  }
-
-.carousel img {
-    max-height: 350px;
-  }
+footer img {
+  width: 32px;
+  height: 32px;
+  margin-right: 10px;
+  transition: transform 0.3s ease;
+}
+/*Ajustes aumentar campos do formulário no rodapé */
+.formulario-contato form input.form-control,
+.formulario-contato form textarea.form-control {
+  width: 100%;
+  max-width: 550px; /* aumenta o comprimento */
+  padding: 14px 16px; /* mais espaço interno */
+  font-size: 1rem; /* texto mais confortável */
+  border-radius: 10px; /* cantos arredondados */
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+/* Campo de mensagem mais alto */
+.formulario-contato form textarea.form-control {
+  height: 140px; /* altura ampliada */
+  resize: vertical; /* permite redimensionar manualmente */
+}
+/* Botão ajustado ao novo tamanho */
+.formulario-contato form .btn {
+  max-width: 550px;
+  padding: 12px;
+  font-size: 1rem;
 }
